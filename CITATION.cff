@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este material, cítalo con estos datos."
+title: "Con el salario básico de $500, ¿nos reemplazarán las máquinas?"
+type: dataset
+authors:
+  - family-names: "Sánchez Pazmiño"
+    given-names: "Daniel"
+repository-code: "https://github.com/dsanchezp18/salario-basico-2027"
+license: MIT
+# MIT corresponde al código; consulta LICENSE-content para texto y figuras.
