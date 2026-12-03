@@ -12,7 +12,7 @@ tags:
 - Mercado laboral
 - Ingresos
 description: ''
-doc_id: QNT-764C-F5A6-282B
+doc_id: QNT-546B-EC57-E6F9
 edition: Julio-Diciembre 2026
 ---
 
@@ -90,7 +90,7 @@ El Gráfico 5 junta, por sector, las dos condiciones que hacen que el básico em
 
 Además de la presión, hace falta una máquina o un programa que haga el trabajo por menos dinero. Eso ya existe en dos sectores de servicios. En alojamiento y comidas, como restaurantes y hoteles, la mitad de los trabajadores formales gana hasta el básico y ya hay pantallas para pedir, pagos con el celular y pedidos por aplicaciones. En los servicios administrativos, como centros de llamadas, digitación y cobranzas, las tareas siguen pasos fijos, justo lo que el software y la inteligencia artificial hacen cada vez mejor y más barato. El comercio también tiene tareas fáciles de automatizar, como las cajas, pero lo que crea cada trabajador creció más que el básico, así que la presión es menor.
 
-En agricultura y transporte, y también en la construcción, donde cada trabajador produce hoy menos que en 2017, la presión existe, pero automatizar es caro o difícil. La maquinaria subió de precio más que el básico desde 2017, manejar un bus o un camión todavía no se automatiza y una obra cambia todos los días. En esos sectores, la salida más barata es otra: contratar sin afiliación, que cuesta cerca de la tercera parte de un trabajador formal con básico [5], o tener menos trabajadores formales. En la construcción, el número de trabajadores afiliados del sector privado cayó 21% entre 2017 y 2025. Algo parecido pasa en arte y otros servicios (recreación, peluquerías, reparaciones): hay presión, pero sus tareas exigen tratar con personas, justo lo que menos se automatiza (Autor, Levy y Murnane, 2003).
+En agricultura y transporte, y también en la construcción, donde cada trabajador produce hoy menos que en 2017, la presión existe, pero automatizar es caro o difícil. La maquinaria subió de precio más que el básico desde 2017, manejar un bus o un camión todavía no se automatiza y una obra cambia todos los días. En esos sectores, la salida más barata es otra: contratar sin afiliación, sin décimos, fondos de reserva ni aportes al IESS, o tener menos trabajadores formales. La mitad de quienes trabajan en el sector informal gana $220 al mes o menos, cerca de un tercio de lo que cuesta un trabajador formal con básico [5]. En la construcción, el número de trabajadores afiliados del sector privado cayó 21% entre 2017 y 2025. Algo parecido pasa en arte y otros servicios (recreación, peluquerías, reparaciones): hay presión, pero sus tareas exigen tratar con personas, justo lo que menos se automatiza (Autor, Levy y Murnane, 2003).
 
 Entonces, ¿nos van a automatizar? A la mayoría de quienes ganan el básico, probablemente no con una máquina. El aumento a $500 empuja a automatizar sobre todo en restaurantes, hoteles y servicios administrativos, donde el software ya hace barato lo que antes hacía una persona. En el resto, el riesgo para el trabajador formal con básico es que su puesto pase a la informalidad, más que a una máquina.
 
