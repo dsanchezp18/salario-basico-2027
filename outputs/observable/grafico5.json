@@ -1,0 +1,204 @@
+{
+  "id": "salario-basico-2027-grafico5",
+  "kind": "bubble",
+  "config": {
+    "x": "cambio_vab_trabajador",
+    "y": "formales_hasta_el_basico",
+    "r": "parte_alrededor",
+    "series": "grupo",
+    "label": "nombre",
+    "label_x": "x_nombre",
+    "label_y": "y_nombre",
+    "label_anchor": "alineacion",
+    "x_label": "Variación del valor agregado por trabajador, 2017-2025 →",
+    "y_label": "↑ Formales que ganan hasta el básico, 2026",
+    "x_format": "percent_points",
+    "y_format": "percent_points",
+    "x_domain": [-25, 60],
+    "x_ticks": [-20, 0, 20, 40, 60],
+    "y_domain": [0, 65],
+    "y_ticks": [0, 20, 40, 60],
+    "palette": {
+      "Más presión": "#2D7DB3",
+      "Menos presión": "#737373"
+    },
+    "shade": {
+      "x1": -25,
+      "x2": 25.33,
+      "y1": 36.35,
+      "y2": 65,
+      "color": "#2D7DB3",
+      "opacity": 0.08
+    },
+    "reference_x": {
+      "value": 25.33,
+      "label": "El básico creció 25%",
+      "label_x": 24.33,
+      "label_y": 1.5,
+      "anchor": "end"
+    },
+    "reference_y": {
+      "value": 36.35,
+      "label": "Promedio: 36%",
+      "label_x": 60,
+      "label_y": 38.35,
+      "anchor": "end"
+    },
+    "tip_fields": [
+      {
+        "field": "sector",
+        "label": "Sector"
+      },
+      {
+        "field": "cambio_vab_trabajador",
+        "label": "Variación del valor agregado por trabajador",
+        "format": "percent_points"
+      },
+      {
+        "field": "formales_hasta_el_basico",
+        "label": "Formales que ganan hasta el básico",
+        "format": "percent_points"
+      },
+      {
+        "field": "parte_alrededor",
+        "label": "Parte de quienes ganan alrededor del básico",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/09_export_observable_json.R",
+  "data": [
+    {
+      "sector": "Arte y otros servicios",
+      "nombre": "Arte y otros\nservicios",
+      "cambio_vab_trabajador": 5.88,
+      "formales_hasta_el_basico": 55.4,
+      "parte_alrededor": 3.26,
+      "grupo": "Más presión",
+      "x_nombre": 5.9,
+      "y_nombre": 60.3,
+      "alineacion": "middle"
+    },
+    {
+      "sector": "Construcción",
+      "nombre": "Construcción",
+      "cambio_vab_trabajador": -19.22,
+      "formales_hasta_el_basico": 35.5,
+      "parte_alrededor": 12.28,
+      "grupo": "Menos presión",
+      "x_nombre": -23.5,
+      "y_nombre": 30,
+      "alineacion": "start"
+    },
+    {
+      "sector": "Manufactura",
+      "nombre": "Manufactura",
+      "cambio_vab_trabajador": 26.39,
+      "formales_hasta_el_basico": 35.25,
+      "parte_alrededor": 14.73,
+      "grupo": "Menos presión",
+      "x_nombre": 31,
+      "y_nombre": 33.3,
+      "alineacion": "start"
+    },
+    {
+      "sector": "Enseñanza",
+      "nombre": "Enseñanza",
+      "cambio_vab_trabajador": 21.81,
+      "formales_hasta_el_basico": 12.46,
+      "parte_alrededor": 2.26,
+      "grupo": "Menos presión",
+      "x_nombre": 19.5,
+      "y_nombre": 12.5,
+      "alineacion": "end"
+    },
+    {
+      "sector": "Comercio",
+      "nombre": "Comercio",
+      "cambio_vab_trabajador": 41.41,
+      "formales_hasta_el_basico": 51.65,
+      "parte_alrededor": 22.96,
+      "grupo": "Menos presión",
+      "x_nombre": 41.4,
+      "y_nombre": 58.3,
+      "alineacion": "middle"
+    },
+    {
+      "sector": "Transporte",
+      "nombre": "Transporte",
+      "cambio_vab_trabajador": -1.09,
+      "formales_hasta_el_basico": 39.8,
+      "parte_alrededor": 8.16,
+      "grupo": "Más presión",
+      "x_nombre": -1.1,
+      "y_nombre": 33.5,
+      "alineacion": "middle"
+    },
+    {
+      "sector": "Salud",
+      "nombre": "Salud",
+      "cambio_vab_trabajador": 31.54,
+      "formales_hasta_el_basico": 21.24,
+      "parte_alrededor": 2.46,
+      "grupo": "Menos presión",
+      "x_nombre": 34,
+      "y_nombre": 21.2,
+      "alineacion": "start"
+    },
+    {
+      "sector": "Agricultura y pesca",
+      "nombre": "Agricultura y\npesca",
+      "cambio_vab_trabajador": 22.32,
+      "formales_hasta_el_basico": 47.43,
+      "parte_alrededor": 12.09,
+      "grupo": "Más presión",
+      "x_nombre": 27.5,
+      "y_nombre": 43.5,
+      "alineacion": "start"
+    },
+    {
+      "sector": "Profesionales y administrativos",
+      "nombre": "Profesionales y\nadministrativos",
+      "cambio_vab_trabajador": -6.13,
+      "formales_hasta_el_basico": 41.07,
+      "parte_alrededor": 8.56,
+      "grupo": "Más presión",
+      "x_nombre": -6.1,
+      "y_nombre": 47.2,
+      "alineacion": "middle"
+    },
+    {
+      "sector": "Alojamiento y comidas",
+      "nombre": "Alojamiento\ny comidas",
+      "cambio_vab_trabajador": 13.72,
+      "formales_hasta_el_basico": 51.31,
+      "parte_alrededor": 6.52,
+      "grupo": "Más presión",
+      "x_nombre": 16.9,
+      "y_nombre": 53.8,
+      "alineacion": "start"
+    },
+    {
+      "sector": "Actividades financieras",
+      "nombre": "Actividades\nfinancieras",
+      "cambio_vab_trabajador": 53.89,
+      "formales_hasta_el_basico": 9.42,
+      "parte_alrededor": 0.36,
+      "grupo": "Menos presión",
+      "x_nombre": 59.5,
+      "y_nombre": 14.5,
+      "alineacion": "end"
+    },
+    {
+      "sector": "Información y comunicación",
+      "nombre": "Información y\ncomunicación",
+      "cambio_vab_trabajador": 11.16,
+      "formales_hasta_el_basico": 35.57,
+      "parte_alrededor": 1.42,
+      "grupo": "Menos presión",
+      "x_nombre": 12.5,
+      "y_nombre": 28.5,
+      "alineacion": "middle"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "id": "salario-basico-2027-grafico4",
+  "kind": "line",
+  "config": {
+    "x": "anio",
+    "y": "indice",
+    "series": "serie",
+    "x_format": "year",
+    "x_ticks": [2007, 2012, 2017, 2022, 2026],
+    "x_ticks_compact": [2007, 2017, 2026],
+    "y_label": "Índice (2007 = 100)",
+    "y_domain": [0, 300],
+    "y_ticks": [0, 100, 200, 300],
+    "reference_y": 100,
+    "reference_dashed": true,
+    "palette": {
+      "Salario básico": "#2D7DB3",
+      "Maquinaria industrial": "#737373",
+      "Software": "#737373",
+      "Computadoras": "#737373"
+    },
+    "line_widths": {
+      "Salario básico": 4
+    },
+    "end_label_max": 21,
+    "end_label_compact": {
+      "Maquinaria industrial": "Maquinaria ind."
+    }
+  },
+  "source_script": "code/analysis/09_export_observable_json.R",
+  "data": [
+    {
+      "serie": "Salario básico",
+      "anio": 2007,
+      "indice": 100
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2008,
+      "indice": 117.6
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2009,
+      "indice": 128.2
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2010,
+      "indice": 141.2
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2011,
+      "indice": 155.3
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2012,
+      "indice": 171.8
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2013,
+      "indice": 187.1
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2014,
+      "indice": 200
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2015,
+      "indice": 208.2
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2016,
+      "indice": 215.3
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2017,
+      "indice": 220.6
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2018,
+      "indice": 227.1
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2019,
+      "indice": 231.8
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2020,
+      "indice": 235.3
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2021,
+      "indice": 235.3
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2022,
+      "indice": 250
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2023,
+      "indice": 264.7
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2024,
+      "indice": 270.6
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2025,
+      "indice": 276.5
+    },
+    {
+      "serie": "Salario básico",
+      "anio": 2026,
+      "indice": 283.5
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2007,
+      "indice": 100
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2008,
+      "indice": 101.9
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2009,
+      "indice": 103.1
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2010,
+      "indice": 103
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2011,
+      "indice": 104.3
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2012,
+      "indice": 105.5
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2013,
+      "indice": 106.2
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2014,
+      "indice": 107.1
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2015,
+      "indice": 107.6
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2016,
+      "indice": 107.6
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2017,
+      "indice": 108.3
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2018,
+      "indice": 110.3
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2019,
+      "indice": 112.7
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2020,
+      "indice": 113.9
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2021,
+      "indice": 117.8
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2022,
+      "indice": 129.6
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2023,
+      "indice": 136.9
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2024,
+      "indice": 140.9
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2025,
+      "indice": 146.3
+    },
+    {
+      "serie": "Maquinaria industrial",
+      "anio": 2026,
+      "indice": 156.7
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2007,
+      "indice": 100
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2008,
+      "indice": 84.8
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2009,
+      "indice": 75.9
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2010,
+      "indice": 71.1
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2011,
+      "indice": 64.7
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2012,
+      "indice": 59.2
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2013,
+      "indice": 55
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2014,
+      "indice": 52.6
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2015,
+      "indice": 50.6
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2016,
+      "indice": 48.6
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2017,
+      "indice": 46.6
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2018,
+      "indice": 45.5
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2019,
+      "indice": 43
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2020,
+      "indice": 40.8
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2021,
+      "indice": 41.2
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2022,
+      "indice": 44.8
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2023,
+      "indice": 44.9
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2024,
+      "indice": 45.3
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2025,
+      "indice": 45.8
+    },
+    {
+      "serie": "Computadoras",
+      "anio": 2026,
+      "indice": 46.5
+    },
+    {
+      "serie": "Software",
+      "anio": 2007,
+      "indice": 100
+    },
+    {
+      "serie": "Software",
+      "anio": 2008,
+      "indice": 101.1
+    },
+    {
+      "serie": "Software",
+      "anio": 2009,
+      "indice": 99.3
+    },
+    {
+      "serie": "Software",
+      "anio": 2010,
+      "indice": 94.5
+    },
+    {
+      "serie": "Software",
+      "anio": 2011,
+      "indice": 94.4
+    },
+    {
+      "serie": "Software",
+      "anio": 2012,
+      "indice": 93
+    },
+    {
+      "serie": "Software",
+      "anio": 2013,
+      "indice": 92.8
+    },
+    {
+      "serie": "Software",
+      "anio": 2014,
+      "indice": 92.5
+    },
+    {
+      "serie": "Software",
+      "anio": 2015,
+      "indice": 91.5
+    },
+    {
+      "serie": "Software",
+      "anio": 2016,
+      "indice": 92.2
+    },
+    {
+      "serie": "Software",
+      "anio": 2017,
+      "indice": 92.9
+    },
+    {
+      "serie": "Software",
+      "anio": 2018,
+      "indice": 92.2
+    },
+    {
+      "serie": "Software",
+      "anio": 2019,
+      "indice": 91.9
+    },
+    {
+      "serie": "Software",
+      "anio": 2020,
+      "indice": 92.4
+    },
+    {
+      "serie": "Software",
+      "anio": 2021,
+      "indice": 92.8
+    },
+    {
+      "serie": "Software",
+      "anio": 2022,
+      "indice": 92.6
+    },
+    {
+      "serie": "Software",
+      "anio": 2023,
+      "indice": 96.4
+    },
+    {
+      "serie": "Software",
+      "anio": 2024,
+      "indice": 103.4
+    },
+    {
+      "serie": "Software",
+      "anio": 2025,
+      "indice": 105.4
+    },
+    {
+      "serie": "Software",
+      "anio": 2026,
+      "indice": 105
+    }
+  ]
+}

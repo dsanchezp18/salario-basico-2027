@@ -1,0 +1,161 @@
+{
+  "id": "salario-basico-2027-grafico1",
+  "kind": "line",
+  "config": {
+    "x": "anio",
+    "y": "indice",
+    "series": "serie",
+    "x_format": "year",
+    "y_label": "Índice (2017 = 100)",
+    "y_domain": [90, 130],
+    "y_ticks": [90, 100, 110, 120, 130],
+    "reference_y": 100,
+    "show_points": true,
+    "palette": {
+      "Salario básico": "#333333",
+      "Valor agregado": "#737373",
+      "Valor agregado por trabajador": "#2D7DB3"
+    },
+    "line_widths": {
+      "Valor agregado por trabajador": 4
+    }
+  },
+  "source_script": "code/analysis/09_export_observable_json.R",
+  "data": [
+    {
+      "anio": 2017,
+      "serie": "Valor agregado",
+      "indice": 100
+    },
+    {
+      "anio": 2017,
+      "serie": "Valor agregado por trabajador",
+      "indice": 100
+    },
+    {
+      "anio": 2017,
+      "serie": "Salario básico",
+      "indice": 100
+    },
+    {
+      "anio": 2018,
+      "serie": "Valor agregado",
+      "indice": 101.1
+    },
+    {
+      "anio": 2018,
+      "serie": "Valor agregado por trabajador",
+      "indice": 100.9
+    },
+    {
+      "anio": 2018,
+      "serie": "Salario básico",
+      "indice": 102.9
+    },
+    {
+      "anio": 2019,
+      "serie": "Valor agregado",
+      "indice": 101.8
+    },
+    {
+      "anio": 2019,
+      "serie": "Valor agregado por trabajador",
+      "indice": 100.6
+    },
+    {
+      "anio": 2019,
+      "serie": "Salario básico",
+      "indice": 105.1
+    },
+    {
+      "anio": 2020,
+      "serie": "Valor agregado",
+      "indice": 92.8
+    },
+    {
+      "anio": 2020,
+      "serie": "Valor agregado por trabajador",
+      "indice": 102.1
+    },
+    {
+      "anio": 2020,
+      "serie": "Salario básico",
+      "indice": 106.7
+    },
+    {
+      "anio": 2021,
+      "serie": "Valor agregado",
+      "indice": 100.2
+    },
+    {
+      "anio": 2021,
+      "serie": "Valor agregado por trabajador",
+      "indice": 97.8
+    },
+    {
+      "anio": 2021,
+      "serie": "Salario básico",
+      "indice": 106.7
+    },
+    {
+      "anio": 2022,
+      "serie": "Valor agregado",
+      "indice": 107.9
+    },
+    {
+      "anio": 2022,
+      "serie": "Valor agregado por trabajador",
+      "indice": 102.8
+    },
+    {
+      "anio": 2022,
+      "serie": "Salario básico",
+      "indice": 113.3
+    },
+    {
+      "anio": 2023,
+      "serie": "Valor agregado",
+      "indice": 113.9
+    },
+    {
+      "anio": 2023,
+      "serie": "Valor agregado por trabajador",
+      "indice": 108.9
+    },
+    {
+      "anio": 2023,
+      "serie": "Salario básico",
+      "indice": 120
+    },
+    {
+      "anio": 2024,
+      "serie": "Valor agregado",
+      "indice": 115.2
+    },
+    {
+      "anio": 2024,
+      "serie": "Valor agregado por trabajador",
+      "indice": 108.4
+    },
+    {
+      "anio": 2024,
+      "serie": "Salario básico",
+      "indice": 122.7
+    },
+    {
+      "anio": 2025,
+      "serie": "Valor agregado",
+      "indice": 122.3
+    },
+    {
+      "anio": 2025,
+      "serie": "Valor agregado por trabajador",
+      "indice": 113.9
+    },
+    {
+      "anio": 2025,
+      "serie": "Salario básico",
+      "indice": 125.3
+    }
+  ]
+}
