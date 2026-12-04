@@ -1,0 +1,284 @@
+{
+  "id": "salario-basico-2027-grafico3",
+  "kind": "horizontal-bar",
+  "config": {
+    "category": "sector",
+    "series": "empleo",
+    "category_order": ["Agricultura y pesca", "Arte y otros servicios", "Alojamiento y comidas", "Construcción", "Comercio", "Transporte", "Profesionales y administrativos", "Manufactura", "Información y comunicación", "Electricidad y agua", "Salud", "Enseñanza", "Actividades financieras"],
+    "value": "porcentaje",
+    "value_format": "percent_points",
+    "label": "etiqueta",
+    "label_value": "total",
+    "label_offset": 1.5,
+    "label_bold": true,
+    "x_label": "Personas que trabajan y ganan menos de $482",
+    "x_domain": [0, 95],
+    "x_ticks": [0, 25, 50, 75],
+    "x_ticks_compact": [0, 50],
+    "margin_left": 200,
+    "height": 560,
+    "palette": {
+      "Con empleo formal": "#737373",
+      "Sin empleo formal": "#2D7DB3"
+    },
+    "tip_pointer": "y",
+    "tip_fields": [
+      {
+        "field": "sector",
+        "label": "Sector"
+      },
+      {
+        "field": "total",
+        "label": "Ganan menos de $482",
+        "format": "percent_points"
+      },
+      {
+        "field": "sin_formal",
+        "label": "Sin empleo formal",
+        "format": "percent_points"
+      },
+      {
+        "field": "con_formal",
+        "label": "Con empleo formal",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/09_export_observable_json.R",
+  "data": [
+    {
+      "sector": "Agricultura y pesca",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 78.42,
+      "total": 83.75,
+      "etiqueta": "",
+      "sin_formal": 78.42,
+      "con_formal": 5.33
+    },
+    {
+      "sector": "Arte y otros servicios",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 52.19,
+      "total": 70.95,
+      "etiqueta": "",
+      "sin_formal": 52.19,
+      "con_formal": 18.76
+    },
+    {
+      "sector": "Alojamiento y comidas",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 46.32,
+      "total": 67.56,
+      "etiqueta": "",
+      "sin_formal": 46.32,
+      "con_formal": 21.23
+    },
+    {
+      "sector": "Construcción",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 62.08,
+      "total": 66.15,
+      "etiqueta": "",
+      "sin_formal": 62.08,
+      "con_formal": 4.07
+    },
+    {
+      "sector": "Comercio",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 39.86,
+      "total": 58.58,
+      "etiqueta": "",
+      "sin_formal": 39.86,
+      "con_formal": 18.73
+    },
+    {
+      "sector": "Transporte",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 44.22,
+      "total": 55.29,
+      "etiqueta": "",
+      "sin_formal": 44.22,
+      "con_formal": 11.07
+    },
+    {
+      "sector": "Profesionales y administrativos",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 31.21,
+      "total": 46.78,
+      "etiqueta": "",
+      "sin_formal": 31.21,
+      "con_formal": 15.57
+    },
+    {
+      "sector": "Manufactura",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 25.4,
+      "total": 40.8,
+      "etiqueta": "",
+      "sin_formal": 25.4,
+      "con_formal": 15.4
+    },
+    {
+      "sector": "Información y comunicación",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 7.46,
+      "total": 27.17,
+      "etiqueta": "",
+      "sin_formal": 7.46,
+      "con_formal": 19.7
+    },
+    {
+      "sector": "Electricidad y agua",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 18.78,
+      "total": 24.35,
+      "etiqueta": "",
+      "sin_formal": 18.78,
+      "con_formal": 5.57
+    },
+    {
+      "sector": "Salud",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 12,
+      "total": 22.92,
+      "etiqueta": "",
+      "sin_formal": 12,
+      "con_formal": 10.93
+    },
+    {
+      "sector": "Enseñanza",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 7.23,
+      "total": 14.26,
+      "etiqueta": "",
+      "sin_formal": 7.23,
+      "con_formal": 7.03
+    },
+    {
+      "sector": "Actividades financieras",
+      "empleo": "Sin empleo formal",
+      "porcentaje": 3.38,
+      "total": 7.97,
+      "etiqueta": "",
+      "sin_formal": 3.38,
+      "con_formal": 4.59
+    },
+    {
+      "sector": "Agricultura y pesca",
+      "empleo": "Con empleo formal",
+      "porcentaje": 5.33,
+      "total": 83.75,
+      "etiqueta": "84%",
+      "sin_formal": 78.42,
+      "con_formal": 5.33
+    },
+    {
+      "sector": "Arte y otros servicios",
+      "empleo": "Con empleo formal",
+      "porcentaje": 18.76,
+      "total": 70.95,
+      "etiqueta": "71%",
+      "sin_formal": 52.19,
+      "con_formal": 18.76
+    },
+    {
+      "sector": "Alojamiento y comidas",
+      "empleo": "Con empleo formal",
+      "porcentaje": 21.23,
+      "total": 67.56,
+      "etiqueta": "68%",
+      "sin_formal": 46.32,
+      "con_formal": 21.23
+    },
+    {
+      "sector": "Construcción",
+      "empleo": "Con empleo formal",
+      "porcentaje": 4.07,
+      "total": 66.15,
+      "etiqueta": "66%",
+      "sin_formal": 62.08,
+      "con_formal": 4.07
+    },
+    {
+      "sector": "Comercio",
+      "empleo": "Con empleo formal",
+      "porcentaje": 18.73,
+      "total": 58.58,
+      "etiqueta": "59%",
+      "sin_formal": 39.86,
+      "con_formal": 18.73
+    },
+    {
+      "sector": "Transporte",
+      "empleo": "Con empleo formal",
+      "porcentaje": 11.07,
+      "total": 55.29,
+      "etiqueta": "55%",
+      "sin_formal": 44.22,
+      "con_formal": 11.07
+    },
+    {
+      "sector": "Profesionales y administrativos",
+      "empleo": "Con empleo formal",
+      "porcentaje": 15.57,
+      "total": 46.78,
+      "etiqueta": "47%",
+      "sin_formal": 31.21,
+      "con_formal": 15.57
+    },
+    {
+      "sector": "Manufactura",
+      "empleo": "Con empleo formal",
+      "porcentaje": 15.4,
+      "total": 40.8,
+      "etiqueta": "41%",
+      "sin_formal": 25.4,
+      "con_formal": 15.4
+    },
+    {
+      "sector": "Información y comunicación",
+      "empleo": "Con empleo formal",
+      "porcentaje": 19.7,
+      "total": 27.17,
+      "etiqueta": "27%",
+      "sin_formal": 7.46,
+      "con_formal": 19.7
+    },
+    {
+      "sector": "Electricidad y agua",
+      "empleo": "Con empleo formal",
+      "porcentaje": 5.57,
+      "total": 24.35,
+      "etiqueta": "24%",
+      "sin_formal": 18.78,
+      "con_formal": 5.57
+    },
+    {
+      "sector": "Salud",
+      "empleo": "Con empleo formal",
+      "porcentaje": 10.93,
+      "total": 22.92,
+      "etiqueta": "23%",
+      "sin_formal": 12,
+      "con_formal": 10.93
+    },
+    {
+      "sector": "Enseñanza",
+      "empleo": "Con empleo formal",
+      "porcentaje": 7.03,
+      "total": 14.26,
+      "etiqueta": "14%",
+      "sin_formal": 7.23,
+      "con_formal": 7.03
+    },
+    {
+      "sector": "Actividades financieras",
+      "empleo": "Con empleo formal",
+      "porcentaje": 4.59,
+      "total": 7.97,
+      "etiqueta": "8%",
+      "sin_formal": 3.38,
+      "con_formal": 4.59
+    }
+  ]
+}

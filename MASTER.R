@@ -23,7 +23,8 @@ pipeline_scripts <- c(
   "code/analysis/05_calculate_ingreso_informales.R",
   "code/analysis/06_plot_vab_por_trabajador_sector.R",
   "code/analysis/07_calculate_quien_gana_basico.R",
-  "code/analysis/08_plot_basico_por_rama.R"
+  "code/analysis/08_plot_basico_por_rama.R",
+  "code/analysis/09_export_observable_json.R"
 )
 
 # 1. Run the pipeline ----

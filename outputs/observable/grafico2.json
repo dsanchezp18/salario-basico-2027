@@ -1,0 +1,120 @@
+{
+  "id": "salario-basico-2027-grafico2",
+  "kind": "horizontal-bar",
+  "config": {
+    "category": "sector",
+    "series": "grupo",
+    "category_order": ["Actividades financieras", "Comercio", "Salud", "Manufactura", "Agricultura y pesca", "Enseñanza", "Alojamiento y comidas", "Información y comunicación", "Arte y otros servicios", "Electricidad y agua", "Transporte", "Profesionales y administrativos", "Construcción"],
+    "value": "cambio",
+    "value_format": "percent_points",
+    "label": "etiqueta",
+    "label_x": 70,
+    "label_fill_series": true,
+    "label_bold": true,
+    "x_label": "Variación entre 2017 y 2025",
+    "x_domain": [-25, 70],
+    "x_ticks": [-20, 0, 20, 40, 60],
+    "x_ticks_compact": [-20, 20, 60],
+    "margin_left": 200,
+    "height": 560,
+    "hide_legend": true,
+    "palette": {
+      "Creció más que el básico": "#737373",
+      "Creció menos que el básico": "#2D7DB3"
+    },
+    "reference_x": 25.33,
+    "reference_label": "Salario básico: +25%",
+    "tip_pointer": "y",
+    "tip_fields": [
+      {
+        "field": "sector",
+        "label": "Sector"
+      },
+      {
+        "field": "etiqueta",
+        "label": "Variación del valor agregado por trabajador"
+      }
+    ]
+  },
+  "source_script": "code/analysis/09_export_observable_json.R",
+  "data": [
+    {
+      "sector": "Actividades financieras",
+      "cambio": 53.89,
+      "etiqueta": "+54%",
+      "grupo": "Creció más que el básico"
+    },
+    {
+      "sector": "Comercio",
+      "cambio": 41.41,
+      "etiqueta": "+41%",
+      "grupo": "Creció más que el básico"
+    },
+    {
+      "sector": "Salud",
+      "cambio": 31.54,
+      "etiqueta": "+32%",
+      "grupo": "Creció más que el básico"
+    },
+    {
+      "sector": "Manufactura",
+      "cambio": 26.39,
+      "etiqueta": "+26%",
+      "grupo": "Creció más que el básico"
+    },
+    {
+      "sector": "Agricultura y pesca",
+      "cambio": 22.32,
+      "etiqueta": "+22%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Enseñanza",
+      "cambio": 21.81,
+      "etiqueta": "+22%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Alojamiento y comidas",
+      "cambio": 13.72,
+      "etiqueta": "+14%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Información y comunicación",
+      "cambio": 11.16,
+      "etiqueta": "+11%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Arte y otros servicios",
+      "cambio": 5.88,
+      "etiqueta": "+6%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Electricidad y agua",
+      "cambio": 3.29,
+      "etiqueta": "+3%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Transporte",
+      "cambio": -1.09,
+      "etiqueta": "-1%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Profesionales y administrativos",
+      "cambio": -6.13,
+      "etiqueta": "-6%",
+      "grupo": "Creció menos que el básico"
+    },
+    {
+      "sector": "Construcción",
+      "cambio": -19.22,
+      "etiqueta": "-19%",
+      "grupo": "Creció menos que el básico"
+    }
+  ]
+}
